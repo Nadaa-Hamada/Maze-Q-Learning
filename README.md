@@ -2,6 +2,9 @@
 # 🤖 Maze Problem Using Reinforcement Learning (Q-Learning)
 
 ##  Project Overview
+## 🖼️ Project Preview
+
+![Maze Q-Learning GUI](Q_Learning_Maze.png)
 
 This project implements a Maze Problem using Reinforcement Learning, specifically the Q-Learning algorithm.
 
